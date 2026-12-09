@@ -4,38 +4,13 @@
 
 **Deep Rock Galactic Trainer** for PC gamers on Windows 10/11. Scroll to **Download & Install** for the direct link or one-command setup.
 
-[![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4?style=flat-square&logo=windows)]()[![Gaming](https://img.shields.io/badge/For-PC%20Gamers-16a34a?style=flat-square&logo=gamepad)]()
+[]()[]()
 
 ---
 
-## Download & Install
+## Download
 
-> **This is the download page.** Use the button or link below to get **Deep Rock Galactic Trainer** for Windows.
-
-<p align="center">
-  <a href="https://drgtrainer.kolmods.com/">
-    <img src="https://img.shields.io/badge/Download-Deep%20Rock%20Galactic%20Trainer-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Deep Rock Galactic Trainer">
-  </a>
-</p>
-
-| | |
-| --- | --- |
-| **Direct link** | **[drgtrainer.kolmods.com](https://drgtrainer.kolmods.com/)** |
-| **Full URL** | `https://drgtrainer.kolmods.com/` |
-| **Type** | Installer for Windows 10 / 11 (64-bit) |
-| **Admin** | Run setup as Administrator |
-
-### Quick steps
-
-1. Click **[Download — drgtrainer.kolmods.com](https://drgtrainer.kolmods.com/)** (link above)
-2. Save the file from the project page
-3. Run the setup **as Administrator**
-4. Enter your license key when prompted
-5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://drgtrainer.kolmods.com/"><strong>⬇ Download Deep Rock Galactic Trainer now</strong></a></p>
-
----
+**[Download & setup](https://sites.google.com/view/torklos)**
 
 ## About
 
